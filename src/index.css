@@ -1,0 +1,328 @@
+* {
+  font-family: 'Spline Sans Mono', monospace,"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+
+body {
+  background-color: rgb(18, 45, 134)!important;
+  padding: 50px;
+  padding-top: 10px;
+  background-image: url(./images/fondo.jpg);
+  background-size: auto;
+  /* background-repeat: no-repeat; */
+  background-attachment:fixed;
+}
+
+.title_app {
+  background-image: url(./images/logo.jpg);
+  border: 1px solid rgb(70, 77, 53);
+  border-radius: 0.25rem;
+  color: rgb(178, 187, 156);
+  font-weight: bolder;
+  padding: 10px;
+  text-align: center;
+}
+
+.subtitle_app {
+  font-size: 0.6rem!important;
+}
+
+.logo {
+  width: 100%;
+  border: 1px solid rgb(70, 77, 53);
+}
+
+input {
+  background-color: rgb(163, 176, 221);
+  color: rgb(255, 255, 255);
+  font-size: 1.3rem;
+  margin-left: 5px!important; 
+  margin-top: 0!important;
+  width: 250px;
+}
+
+.col {
+  margin:0!important;
+  padding:0!important;
+}
+.card {
+  background-color: rgb(163, 176, 221)!important;
+  margin-left: 0;
+  margin-right: 10px;
+  margin-top: 25px;
+  width: 300px;
+}
+
+.card-header {
+  background-color: rgb(78, 103, 194)!important;
+  color: rgb(255, 255, 255);
+  justify-content: space-between;
+}
+
+.card-header .row_player_detail{
+  font-size: 0.6rem!important;
+}
+
+.card-header .row_player_detail span {
+  font-weight: bolder;
+  justify-content: space-between;
+}
+
+.card-title {
+  margin: 0px!important;
+  color: rgb(71, 109, 71);
+  font-size: 1.2rem!important;
+  font-weight: bold!important;
+  text-align: center;
+}
+
+.card-footer {
+  text-align: right;
+  font-size: 0.6rem;
+}
+
+.card_score {
+  padding: 5px 8px!important;
+}
+
+.card_score .row{
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.7rem;
+  text-align: center;
+}
+
+
+.card_score .col {
+  margin: 10px;
+  margin-top:0;
+  padding: 0;
+}
+
+.card_close {
+  border: none;
+  background-color: transparent;
+  color: white;
+  padding: 0;
+  margin: 0;
+  margin-left: 10px;
+}
+
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+}
+
+.hidden{
+  display: none!important;
+}
+
+.row_score {
+  border:  1.5px solid rgb(78, 103, 194);
+  border-radius: 0.25rem;
+  margin-bottom: 3px;
+  font-size: 0.8rem;
+  font-weight: bolder;
+}
+
+.score_overall_img {
+  width: 32px;
+}
+
+.score_overall_text {
+  font-size: 1rem;
+  font-weight: bolder;
+}
+
+.score_img {
+  width: 24px;
+}
+
+.score_text {
+  font-size: 0.9rem;
+  font-weight: bolder;
+}
+
+
+.row_score_bck_solo {
+  background-color: rgb(214, 190, 190);
+}
+.row_score_bck_solo .label_type {
+  color: rgb(204, 72, 72);
+  text-shadow: -1px 1px 1px #000000;
+  font-size: 0.8rem;
+}
+
+
+.row_score_bck_duo {
+  background-color: rgb(200, 226, 206);
+}
+.row_score_bck_duo .label_type {
+  color: rgb(38, 221, 81);
+  text-shadow: -1px 1px 1px #000000;
+  font-size: 0.8rem;
+}
+
+.row_score_bck_squad {
+  background-color: rgb(219, 191, 218);
+}
+.row_score_bck_squad .label_type {
+  color: rgb(214, 30, 208);
+  text-shadow: -1px 1px 1px #000000;
+  font-size: 0.8rem;
+}
+
+.row_score_bck_ltm {
+  background-color: rgb(220, 232, 173);
+}
+.row_score_bck_ltm .label_type {
+  color: rgb(150, 170, 70);
+  text-shadow: -1px 1px 1px #000000;
+  font-size: 0.8rem;
+}
+
+.row>* {
+  padding: 0 5px!important;
+}
+
+.row_partial_kd {
+  color: green;
+  font-weight: bolder;
+  font-size: 0.8rem;
+}
+
+.label_type{
+  margin-left: 0;
+}
+
+.winter{
+  border: 10px solid transparent!important;
+  padding: 2px;
+  border-image: url(./images/border.png) 30 !important;  
+}
+
+.silver{
+  border: 10px solid transparent!important;
+  padding: 2px;
+  border-image: url(./images/border-plata.png) 30 !important;  
+}
+
+.bronce{
+  border: 10px solid transparent!important;
+  padding: 2px;
+  border-image: url(./images/border-bronce.png) 30 !important;  
+}
+
+
+#buttonSearch, #buttonSizeCards, #buttonStatiscs, #buttonMap, .order {
+  padding: 2px 4px!important;
+  margin-left: 10px;
+  margin-top: 0px;
+  background-color: rgb(78, 103, 194)!important;
+  width: 130px;
+}
+
+
+
+.img-kd {
+  width: 48px;  
+  margin-right: 6px;
+}
+
+.col_player_level {
+  font-size: 0.6rem;
+}
+
+.order {
+  width: 60px;
+  margin: 0 5px;
+}
+
+.map-container {
+
+  position: relative;
+  width: 100%;
+  max-width: 900px; /* Puedes ajustar el ancho máximo según tus necesidades */
+  margin: 50px auto; /* Centrar el contenedor */
+}
+
+.responsive-img {
+  width: 100%;
+  height: auto;
+  display: block; /* Para eliminar cualquier espacio adicional debajo de la imagen */
+}
+
+
+/* RESPONSIVE
+   ========================================================================= */
+ 
+/* Tablets en horizonal y escritorios normales
+   ------------------------------------------------------------------------- */
+@media (max-width: 1199px) {  /* lg */
+}
+ 
+@media (max-width: 991px) {  /* lg */
+
+  .card {
+    width: 45%;
+  }
+
+  #inputSearch{
+    width: 100%;
+    margin-left: 0!important;
+
+  }
+
+  #buttonSearch, #buttonSizeCards, #buttonStatiscs, #buttonMap, .order {
+    margin-top: 5px;
+    margin-left: 0px;
+  }
+
+  #buttonSearch {
+    width: 100%!important;
+  }
+
+  #buttonSizeCards, #buttonStatiscs, #buttonMap  {
+    /* width: 100%!important; */
+  }
+
+  .grid {
+    /* justify-content: center; */
+  }
+
+  
+  body {
+    background-image: url(./images/fondo-mini.jpg);
+  } 
+}
+
+
+/* Móviles en horizontal o tablets en vertical
+   ------------------------------------------------------------------------- */
+@media (max-width: 767px) { /* sm */
+  .card {
+    width: 100%;
+  }
+
+}
+ 
+
+/* Móviles en horizontal o tablets en vertical
+   ------------------------------------------------------------------------- */
+@media (max-width: 575px) { /* xs */
+
+}
+
+
+
+  
+/* Móviles en vertical
+   ------------------------------------------------------------------------- */
+@media (max-width: 480px) {  /*  */
+
+
+
+  
+  
+}

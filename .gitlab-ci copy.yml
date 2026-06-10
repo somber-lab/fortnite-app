@@ -1,0 +1,52 @@
+stages:
+  - setup
+  - build
+  - deploy
+
+  
+variables:
+  CONTAINER_PORT: 8460
+
+services:
+  - docker:24.0.5-dind
+
+get_project_info:
+  stage: setup
+  only:
+    - master
+  tags: 
+    - somber-docker
+  script:
+    - chmod 755 ./get-version.sh
+    - PROJECT_INFO=$(./get-version.sh)  
+    - eval $PROJECT_INFO
+
+build image:
+  stage: build
+  only:
+    - master
+  tags: 
+    - somber-docker
+  script:
+    # construye la imagen y le agrega el tag del repositorio docker hosted de nexus
+    - docker build  -t $SOURCE_REGISTRY/$IMAGE_NAME .  
+    
+    #login en el repositorio docker hosted de nexus, sube la imagen y la borra
+    - docker login -u $USER_REGISTRY -p $PASS_REGISTRY $SOURCE_REGISTRY
+    - docker push $SOURCE_REGISTRY/$IMAGE_NAME
+    - docker image rm $SOURCE_REGISTRY/$IMAGE_NAME
+
+deploy container:
+  stage: deploy
+  only:
+  - master
+  tags: 
+    - somber-docker
+  script:
+    # elimina el contenedor basado en esta imagen si existe
+    - docker rm -f $CONTAINER_NAME 2>/dev/null || true
+
+    # login en el repositorio docker group y crea contenedor con ella
+    - docker login -u $USER_DOCKER -p $PASS_DOCKER $SOURCE_DOCKER
+    - docker pull $SOURCE_DOCKER/$IMAGE_NAME
+    - docker run -d --name $CONTAINER_NAME -p $CONTAINER_PORT:80 $SOURCE_DOCKER/$IMAGE_NAME
